@@ -52,7 +52,7 @@ class Section2 {
 
     getIconUrl(champName) {
         const safe = champName.replace(/'/g, '').replace(/ /g, '_').replace(/\./g, '');
-        return `../champion_icons/${safe}.png`; // Usamos la misma ruta relativa que en el original
+        return `champion_icons/${safe}.png`; // Usamos la misma ruta relativa que en el original
     }
 
     init() {
@@ -70,8 +70,8 @@ class Section2 {
         this.nodeLayer = this.svgMap.append("g");
 
         Promise.all([
-            d3.csv("../data/top_global.csv", d => this.rowConverter(d)),
-            d3.csv("../data/top_roles.csv", d => this.rowConverter(d)),
+            d3.csv("data/top_global.csv", d => this.rowConverter(d)),
+            d3.csv("data/top_roles.csv", d => this.rowConverter(d)),
             d3.csv("export/section2/vis2_3_bump.csv", d => this.rowConverter(d)),
             d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json") // Mismo TopoJSON del original
         ]).then(files => {

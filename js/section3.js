@@ -44,7 +44,7 @@ class Section3 {
 
     getIconUrl(champName) {
         const safe = champName.replace(/'/g, '').replace(/ /g, '_').replace(/\./g, '');
-        return `../champion_icons/${safe}.png`;
+        return `champion_icons/${safe}.png`;
     }
 
     init() {
