@@ -1,0 +1,541 @@
+league,patch,position,champion,count,total_games,presence_rate
+EWC,16.07,bot,Corki,5,13,38.46
+EWC,16.07,bot,Ashe,4,13,30.77
+EWC,16.07,bot,Caitlyn,4,13,30.77
+EWC,16.07,jng,Xin Zhao,6,13,46.15
+EWC,16.07,jng,Nocturne,3,13,23.08
+EWC,16.07,jng,Pantheon,3,13,23.08
+EWC,16.07,mid,Azir,4,13,30.77
+EWC,16.07,mid,Ryze,4,13,30.77
+EWC,16.07,mid,Orianna,3,13,23.08
+EWC,16.07,sup,Bard,5,13,38.46
+EWC,16.07,sup,Nami,5,13,38.46
+EWC,16.07,sup,Seraphine,4,13,30.77
+EWC,16.07,top,Gnar,4,13,30.77
+EWC,16.07,top,Rumble,4,13,30.77
+EWC,16.07,top,Jayce,3,13,23.08
+EWC,16.08,bot,Caitlyn,14,47,29.79
+EWC,16.08,bot,Ashe,13,47,27.66
+EWC,16.08,bot,Yunara,12,47,25.53
+EWC,16.08,jng,Jarvan IV,16,47,34.04
+EWC,16.08,jng,Xin Zhao,15,47,31.91
+EWC,16.08,jng,Pantheon,12,47,25.53
+EWC,16.08,mid,Annie,13,47,27.66
+EWC,16.08,mid,Ryze,12,47,25.53
+EWC,16.08,mid,Aurora,10,47,21.28
+EWC,16.08,sup,Bard,14,47,29.79
+EWC,16.08,sup,Seraphine,13,47,27.66
+EWC,16.08,sup,Lulu,10,47,21.28
+EWC,16.08,top,Rumble,17,47,36.17
+EWC,16.08,top,Gnar,11,47,23.4
+EWC,16.08,top,Sion,11,47,23.4
+EWC,16.09,bot,Ezreal,20,67,29.85
+EWC,16.09,bot,Lucian,17,67,25.37
+EWC,16.09,bot,Ashe,14,67,20.9
+EWC,16.09,jng,Jarvan IV,21,67,31.34
+EWC,16.09,jng,Xin Zhao,18,67,26.87
+EWC,16.09,jng,Pantheon,17,67,25.37
+EWC,16.09,mid,Ryze,21,67,31.34
+EWC,16.09,mid,Cassiopeia,14,67,20.9
+EWC,16.09,mid,Aurora,13,67,19.4
+EWC,16.09,sup,Bard,18,67,26.87
+EWC,16.09,sup,Milio,15,67,22.39
+EWC,16.09,sup,Nautilus,13,67,19.4
+EWC,16.09,top,Sion,18,67,26.87
+EWC,16.09,top,Rumble,14,67,20.9
+EWC,16.09,top,Renekton,13,67,19.4
+EWC,16.1,bot,Ashe,8,24,33.33
+EWC,16.1,bot,Lucian,6,24,25.0
+EWC,16.1,bot,Ezreal,5,24,20.83
+EWC,16.1,jng,Naafiri,7,24,29.17
+EWC,16.1,jng,Lee Sin,6,24,25.0
+EWC,16.1,jng,Pantheon,6,24,25.0
+EWC,16.1,mid,Ryze,8,24,33.33
+EWC,16.1,mid,Cassiopeia,7,24,29.17
+EWC,16.1,mid,Twisted Fate,5,24,20.83
+EWC,16.1,sup,Seraphine,8,24,33.33
+EWC,16.1,sup,Bard,6,24,25.0
+EWC,16.1,sup,Milio,6,24,25.0
+EWC,16.1,top,Jayce,7,24,29.17
+EWC,16.1,top,Sion,7,24,29.17
+EWC,16.1,top,Gnar,6,24,25.0
+FST,16.05,bot,Yunara,13,45,28.89
+FST,16.05,bot,Ashe,10,45,22.22
+FST,16.05,bot,Corki,10,45,22.22
+FST,16.05,jng,Vi,12,45,26.67
+FST,16.05,jng,Xin Zhao,11,45,24.44
+FST,16.05,jng,Jarvan IV,10,45,22.22
+FST,16.05,mid,Ahri,12,45,26.67
+FST,16.05,mid,Aurora,10,45,22.22
+FST,16.05,mid,Galio,8,45,17.78
+FST,16.05,sup,Alistar,9,45,20.0
+FST,16.05,sup,Lulu,9,45,20.0
+FST,16.05,sup,Neeko,9,45,20.0
+FST,16.05,top,Renekton,10,45,22.22
+FST,16.05,top,K'Sante,9,45,20.0
+FST,16.05,top,Sion,9,45,20.0
+LCK,16.01,bot,Yunara,17,51,33.33
+LCK,16.01,bot,Corki,14,51,27.45
+LCK,16.01,bot,Varus,12,51,23.53
+LCK,16.01,jng,Xin Zhao,16,51,31.37
+LCK,16.01,jng,Jarvan IV,15,51,29.41
+LCK,16.01,jng,Pantheon,12,51,23.53
+LCK,16.01,mid,Ryze,19,51,37.25
+LCK,16.01,mid,Taliyah,17,51,33.33
+LCK,16.01,mid,Orianna,13,51,25.49
+LCK,16.01,sup,Alistar,11,51,21.57
+LCK,16.01,sup,Neeko,11,51,21.57
+LCK,16.01,sup,Bard,9,51,17.65
+LCK,16.01,top,K'Sante,13,51,25.49
+LCK,16.01,top,Renekton,13,51,25.49
+LCK,16.01,top,Sion,11,51,21.57
+LCK,16.02,bot,Corki,9,33,27.27
+LCK,16.02,bot,Ezreal,9,33,27.27
+LCK,16.02,bot,Yunara,9,33,27.27
+LCK,16.02,jng,Jarvan IV,9,33,27.27
+LCK,16.02,jng,Vi,9,33,27.27
+LCK,16.02,jng,Xin Zhao,9,33,27.27
+LCK,16.02,mid,Azir,9,33,27.27
+LCK,16.02,mid,Orianna,8,33,24.24
+LCK,16.02,mid,Ryze,8,33,24.24
+LCK,16.02,sup,Nautilus,7,33,21.21
+LCK,16.02,sup,Neeko,7,33,21.21
+LCK,16.02,sup,Alistar,6,33,18.18
+LCK,16.02,top,Sion,8,33,24.24
+LCK,16.02,top,Ambessa,7,33,21.21
+LCK,16.02,top,K'Sante,7,33,21.21
+LCK,16.03,bot,Yunara,10,41,24.39
+LCK,16.03,bot,Ashe,8,41,19.51
+LCK,16.03,bot,Varus,8,41,19.51
+LCK,16.03,jng,Jarvan IV,9,41,21.95
+LCK,16.03,jng,Wukong,9,41,21.95
+LCK,16.03,jng,Xin Zhao,9,41,21.95
+LCK,16.03,mid,Azir,10,41,24.39
+LCK,16.03,mid,Taliyah,9,41,21.95
+LCK,16.03,mid,Ryze,8,41,19.51
+LCK,16.03,sup,Rakan,9,41,21.95
+LCK,16.03,sup,Lulu,8,41,19.51
+LCK,16.03,sup,Seraphine,8,41,19.51
+LCK,16.03,top,Renekton,9,41,21.95
+LCK,16.03,top,Gnar,8,41,19.51
+LCK,16.03,top,Sion,8,41,19.51
+LCK,16.06,bot,Yunara,7,21,33.33
+LCK,16.06,bot,Ezreal,6,21,28.57
+LCK,16.06,bot,Jhin,6,21,28.57
+LCK,16.06,jng,Jarvan IV,10,21,47.62
+LCK,16.06,jng,Xin Zhao,8,21,38.1
+LCK,16.06,jng,Pantheon,7,21,33.33
+LCK,16.06,mid,Ryze,9,21,42.86
+LCK,16.06,mid,Azir,7,21,33.33
+LCK,16.06,mid,Annie,5,21,23.81
+LCK,16.06,sup,Bard,7,21,33.33
+LCK,16.06,sup,Anivia,5,21,23.81
+LCK,16.06,sup,Nautilus,5,21,23.81
+LCK,16.06,top,Jayce,9,21,42.86
+LCK,16.06,top,Gnar,6,21,28.57
+LCK,16.06,top,K'Sante,6,21,28.57
+LCK,16.07,bot,Ezreal,17,45,37.78
+LCK,16.07,bot,Yunara,16,45,35.56
+LCK,16.07,bot,Ashe,10,45,22.22
+LCK,16.07,jng,Jarvan IV,17,45,37.78
+LCK,16.07,jng,Xin Zhao,15,45,33.33
+LCK,16.07,jng,Pantheon,14,45,31.11
+LCK,16.07,mid,Ryze,13,45,28.89
+LCK,16.07,mid,Annie,12,45,26.67
+LCK,16.07,mid,Azir,12,45,26.67
+LCK,16.07,sup,Lulu,14,45,31.11
+LCK,16.07,sup,Neeko,14,45,31.11
+LCK,16.07,sup,Bard,13,45,28.89
+LCK,16.07,top,Gnar,15,45,33.33
+LCK,16.07,top,Jayce,14,45,31.11
+LCK,16.07,top,Ambessa,10,45,22.22
+LCK,16.08,bot,Ezreal,14,44,31.82
+LCK,16.08,bot,Yunara,12,44,27.27
+LCK,16.08,bot,Jhin,11,44,25.0
+LCK,16.08,jng,Xin Zhao,19,44,43.18
+LCK,16.08,jng,Jarvan IV,16,44,36.36
+LCK,16.08,jng,Pantheon,11,44,25.0
+LCK,16.08,mid,Annie,16,44,36.36
+LCK,16.08,mid,Aurora,13,44,29.55
+LCK,16.08,mid,Azir,10,44,22.73
+LCK,16.08,sup,Lulu,12,44,27.27
+LCK,16.08,sup,Neeko,12,44,27.27
+LCK,16.08,sup,Bard,9,44,20.45
+LCK,16.08,top,Jayce,13,44,29.55
+LCK,16.08,top,Gnar,12,44,27.27
+LCK,16.08,top,Renekton,11,44,25.0
+LCK,16.09,bot,Ashe,15,45,33.33
+LCK,16.09,bot,Caitlyn,11,45,24.44
+LCK,16.09,bot,Ezreal,11,45,24.44
+LCK,16.09,jng,Jarvan IV,16,45,35.56
+LCK,16.09,jng,Xin Zhao,16,45,35.56
+LCK,16.09,jng,Pantheon,12,45,26.67
+LCK,16.09,mid,Ryze,15,45,33.33
+LCK,16.09,mid,Cassiopeia,11,45,24.44
+LCK,16.09,mid,Taliyah,8,45,17.78
+LCK,16.09,sup,Seraphine,16,45,35.56
+LCK,16.09,sup,Lulu,11,45,24.44
+LCK,16.09,sup,Milio,11,45,24.44
+LCK,16.09,top,Sion,13,45,28.89
+LCK,16.09,top,Gnar,12,45,26.67
+LCK,16.09,top,Renekton,12,45,26.67
+LCK,16.1,bot,Lucian,15,49,30.61
+LCK,16.1,bot,Caitlyn,12,49,24.49
+LCK,16.1,bot,Ezreal,12,49,24.49
+LCK,16.1,jng,Pantheon,15,49,30.61
+LCK,16.1,jng,Lee Sin,14,49,28.57
+LCK,16.1,jng,Xin Zhao,14,49,28.57
+LCK,16.1,mid,Ryze,18,49,36.73
+LCK,16.1,mid,Annie,10,49,20.41
+LCK,16.1,mid,Viktor,10,49,20.41
+LCK,16.1,sup,Nautilus,15,49,30.61
+LCK,16.1,sup,Karma,14,49,28.57
+LCK,16.1,sup,Bard,13,49,26.53
+LCK,16.1,top,Rumble,17,49,34.69
+LCK,16.1,top,Sion,13,49,26.53
+LCK,16.1,top,Gnar,10,49,20.41
+LCS,16.02,bot,Corki,6,18,33.33
+LCS,16.02,bot,Aphelios,5,18,27.78
+LCS,16.02,bot,Kai'Sa,4,18,22.22
+LCS,16.02,jng,Vi,7,18,38.89
+LCS,16.02,jng,Wukong,6,18,33.33
+LCS,16.02,jng,Jarvan IV,5,18,27.78
+LCS,16.02,mid,Azir,7,18,38.89
+LCS,16.02,mid,Orianna,7,18,38.89
+LCS,16.02,mid,Taliyah,7,18,38.89
+LCS,16.02,sup,Bard,6,18,33.33
+LCS,16.02,sup,Nami,5,18,27.78
+LCS,16.02,sup,Alistar,4,18,22.22
+LCS,16.02,top,Renekton,8,18,44.44
+LCS,16.02,top,K'Sante,6,18,33.33
+LCS,16.02,top,Rumble,5,18,27.78
+LCS,16.03,bot,Yunara,6,20,30.0
+LCS,16.03,bot,Corki,5,20,25.0
+LCS,16.03,bot,Ezreal,4,20,20.0
+LCS,16.03,jng,Vi,6,20,30.0
+LCS,16.03,jng,Wukong,5,20,25.0
+LCS,16.03,jng,Jarvan IV,4,20,20.0
+LCS,16.03,mid,Ryze,7,20,35.0
+LCS,16.03,mid,Taliyah,6,20,30.0
+LCS,16.03,mid,Azir,5,20,25.0
+LCS,16.03,sup,Nami,5,20,25.0
+LCS,16.03,sup,Neeko,5,20,25.0
+LCS,16.03,sup,Lulu,4,20,20.0
+LCS,16.03,top,Renekton,6,20,30.0
+LCS,16.03,top,Sion,6,20,30.0
+LCS,16.03,top,Rumble,5,20,25.0
+LCS,16.04,bot,Corki,6,21,28.57
+LCS,16.04,bot,Yunara,5,21,23.81
+LCS,16.04,bot,Ashe,4,21,19.05
+LCS,16.04,jng,Wukong,6,21,28.57
+LCS,16.04,jng,Xin Zhao,5,21,23.81
+LCS,16.04,jng,Jarvan IV,4,21,19.05
+LCS,16.04,mid,Azir,5,21,23.81
+LCS,16.04,mid,Orianna,5,21,23.81
+LCS,16.04,mid,Ryze,5,21,23.81
+LCS,16.04,sup,Nami,6,21,28.57
+LCS,16.04,sup,Bard,5,21,23.81
+LCS,16.04,sup,Lulu,5,21,23.81
+LCS,16.04,top,Gnar,5,21,23.81
+LCS,16.04,top,Renekton,5,21,23.81
+LCS,16.04,top,Rumble,5,21,23.81
+LCS,16.07,bot,Corki,8,21,38.1
+LCS,16.07,bot,Yunara,7,21,33.33
+LCS,16.07,bot,Ezreal,6,21,28.57
+LCS,16.07,jng,Pantheon,6,21,28.57
+LCS,16.07,jng,Xin Zhao,6,21,28.57
+LCS,16.07,jng,Jarvan IV,4,21,19.05
+LCS,16.07,mid,Ryze,7,21,33.33
+LCS,16.07,mid,Annie,4,21,19.05
+LCS,16.07,mid,Azir,4,21,19.05
+LCS,16.07,sup,Nami,8,21,38.1
+LCS,16.07,sup,Neeko,7,21,33.33
+LCS,16.07,sup,Lulu,6,21,28.57
+LCS,16.07,top,Rumble,6,21,28.57
+LCS,16.07,top,Ambessa,5,21,23.81
+LCS,16.07,top,Gnar,5,21,23.81
+LCS,16.08,bot,Ashe,6,19,31.58
+LCS,16.08,bot,Corki,5,19,26.32
+LCS,16.08,bot,Ezreal,5,19,26.32
+LCS,16.08,jng,Pantheon,6,19,31.58
+LCS,16.08,jng,Xin Zhao,6,19,31.58
+LCS,16.08,jng,Jarvan IV,5,19,26.32
+LCS,16.08,mid,Annie,5,19,26.32
+LCS,16.08,mid,Aurora,5,19,26.32
+LCS,16.08,mid,Azir,5,19,26.32
+LCS,16.08,sup,Bard,6,19,31.58
+LCS,16.08,sup,Nami,6,19,31.58
+LCS,16.08,sup,Seraphine,6,19,31.58
+LCS,16.08,top,Sion,7,19,36.84
+LCS,16.08,top,Rumble,6,19,31.58
+LCS,16.08,top,Gnar,5,19,26.32
+LCS,16.09,bot,Ashe,7,20,35.0
+LCS,16.09,bot,Ezreal,7,20,35.0
+LCS,16.09,bot,Corki,6,20,30.0
+LCS,16.09,jng,Jarvan IV,6,20,30.0
+LCS,16.09,jng,Vi,6,20,30.0
+LCS,16.09,jng,Xin Zhao,6,20,30.0
+LCS,16.09,mid,Viktor,5,20,25.0
+LCS,16.09,mid,Annie,4,20,20.0
+LCS,16.09,mid,Ryze,4,20,20.0
+LCS,16.09,sup,Nami,8,20,40.0
+LCS,16.09,sup,Seraphine,7,20,35.0
+LCS,16.09,sup,Bard,4,20,20.0
+LCS,16.09,top,Rumble,8,20,40.0
+LCS,16.09,top,Jayce,4,20,20.0
+LCS,16.09,top,K'Sante,4,20,20.0
+LCS,16.1,bot,Caitlyn,6,19,31.58
+LCS,16.1,bot,Lucian,5,19,26.32
+LCS,16.1,bot,Ashe,4,19,21.05
+LCS,16.1,jng,Jarvan IV,5,19,26.32
+LCS,16.1,jng,Xin Zhao,4,19,21.05
+LCS,16.1,jng,Naafiri,3,19,15.79
+LCS,16.1,mid,Annie,6,19,31.58
+LCS,16.1,mid,Ryze,4,19,21.05
+LCS,16.1,mid,Anivia,3,19,15.79
+LCS,16.1,sup,Milio,5,19,26.32
+LCS,16.1,sup,Bard,4,19,21.05
+LCS,16.1,sup,Nautilus,4,19,21.05
+LCS,16.1,top,Sion,6,19,31.58
+LCS,16.1,top,Rumble,5,19,26.32
+LCS,16.1,top,Jayce,4,19,21.05
+LCS,16.11,bot,Ashe,2,6,33.33
+LCS,16.11,bot,Ezreal,2,6,33.33
+LCS,16.11,bot,Lucian,2,6,33.33
+LCS,16.11,jng,Naafiri,2,6,33.33
+LCS,16.11,jng,Jarvan IV,1,6,16.67
+LCS,16.11,jng,Kha'Zix,1,6,16.67
+LCS,16.11,mid,Orianna,2,6,33.33
+LCS,16.11,mid,Ryze,2,6,33.33
+LCS,16.11,mid,Akali,1,6,16.67
+LCS,16.11,sup,Bard,2,6,33.33
+LCS,16.11,sup,Milio,2,6,33.33
+LCS,16.11,sup,Seraphine,2,6,33.33
+LCS,16.11,top,Ornn,2,6,33.33
+LCS,16.11,top,Renekton,2,6,33.33
+LCS,16.11,top,Rumble,2,6,33.33
+LEC,16.01,bot,Yunara,10,18,55.56
+LEC,16.01,bot,Corki,9,18,50.0
+LEC,16.01,bot,Varus,6,18,33.33
+LEC,16.01,jng,Wukong,8,18,44.44
+LEC,16.01,jng,Jarvan IV,5,18,27.78
+LEC,16.01,jng,Vi,5,18,27.78
+LEC,16.01,mid,Azir,12,18,66.67
+LEC,16.01,mid,Ryze,7,18,38.89
+LEC,16.01,mid,Taliyah,7,18,38.89
+LEC,16.01,sup,Alistar,8,18,44.44
+LEC,16.01,sup,Bard,7,18,38.89
+LEC,16.01,sup,Nautilus,6,18,33.33
+LEC,16.01,top,K'Sante,8,18,44.44
+LEC,16.01,top,Rumble,6,18,33.33
+LEC,16.01,top,Ambessa,5,18,27.78
+LEC,16.02,bot,Yunara,16,36,44.44
+LEC,16.02,bot,Aphelios,11,36,30.56
+LEC,16.02,bot,Corki,8,36,22.22
+LEC,16.02,jng,Pantheon,13,36,36.11
+LEC,16.02,jng,Jarvan IV,10,36,27.78
+LEC,16.02,jng,Vi,9,36,25.0
+LEC,16.02,mid,Azir,19,36,52.78
+LEC,16.02,mid,Ryze,13,36,36.11
+LEC,16.02,mid,Orianna,11,36,30.56
+LEC,16.02,sup,Alistar,16,36,44.44
+LEC,16.02,sup,Rakan,11,36,30.56
+LEC,16.02,sup,Nautilus,7,36,19.44
+LEC,16.02,top,K'Sante,22,36,61.11
+LEC,16.02,top,Rumble,21,36,58.33
+LEC,16.02,top,Sion,7,36,19.44
+LEC,16.03,bot,Corki,19,51,37.25
+LEC,16.03,bot,Yunara,14,51,27.45
+LEC,16.03,bot,Ezreal,12,51,23.53
+LEC,16.03,jng,Xin Zhao,15,51,29.41
+LEC,16.03,jng,Vi,13,51,25.49
+LEC,16.03,jng,Jarvan IV,12,51,23.53
+LEC,16.03,mid,Azir,21,51,41.18
+LEC,16.03,mid,Taliyah,15,51,29.41
+LEC,16.03,mid,Orianna,12,51,23.53
+LEC,16.03,sup,Bard,15,51,29.41
+LEC,16.03,sup,Nautilus,13,51,25.49
+LEC,16.03,sup,Neeko,13,51,25.49
+LEC,16.03,top,Sion,15,51,29.41
+LEC,16.03,top,K'Sante,12,51,23.53
+LEC,16.03,top,Rumble,11,51,21.57
+LEC,16.06,bot,Ezreal,6,19,31.58
+LEC,16.06,bot,Ashe,5,19,26.32
+LEC,16.06,bot,Corki,5,19,26.32
+LEC,16.06,jng,Xin Zhao,7,19,36.84
+LEC,16.06,jng,Vi,5,19,26.32
+LEC,16.06,jng,Nocturne,4,19,21.05
+LEC,16.06,mid,Ahri,5,19,26.32
+LEC,16.06,mid,Aurora,5,19,26.32
+LEC,16.06,mid,Azir,4,19,21.05
+LEC,16.06,sup,Nami,7,19,36.84
+LEC,16.06,sup,Seraphine,5,19,26.32
+LEC,16.06,sup,Bard,4,19,21.05
+LEC,16.06,top,Rumble,7,19,36.84
+LEC,16.06,top,K'Sante,6,19,31.58
+LEC,16.06,top,Renekton,5,19,26.32
+LEC,16.07,bot,Ezreal,12,33,36.36
+LEC,16.07,bot,Yunara,11,33,33.33
+LEC,16.07,bot,Ashe,9,33,27.27
+LEC,16.07,jng,Xin Zhao,13,33,39.39
+LEC,16.07,jng,Pantheon,9,33,27.27
+LEC,16.07,jng,Wukong,9,33,27.27
+LEC,16.07,mid,Ahri,8,33,24.24
+LEC,16.07,mid,Azir,8,33,24.24
+LEC,16.07,mid,Viktor,8,33,24.24
+LEC,16.07,sup,Lulu,12,33,36.36
+LEC,16.07,sup,Nami,10,33,30.3
+LEC,16.07,sup,Seraphine,9,33,27.27
+LEC,16.07,top,Sion,9,33,27.27
+LEC,16.07,top,Gnar,8,33,24.24
+LEC,16.07,top,Renekton,8,33,24.24
+LEC,16.08,bot,Ezreal,9,29,31.03
+LEC,16.08,bot,Corki,8,29,27.59
+LEC,16.08,bot,Yunara,8,29,27.59
+LEC,16.08,jng,Xin Zhao,9,29,31.03
+LEC,16.08,jng,Jarvan IV,8,29,27.59
+LEC,16.08,jng,Nocturne,8,29,27.59
+LEC,16.08,mid,Aurora,8,29,27.59
+LEC,16.08,mid,Azir,7,29,24.14
+LEC,16.08,mid,Ryze,7,29,24.14
+LEC,16.08,sup,Nami,10,29,34.48
+LEC,16.08,sup,Bard,9,29,31.03
+LEC,16.08,sup,Karma,8,29,27.59
+LEC,16.08,top,Rumble,8,29,27.59
+LEC,16.08,top,Gnar,6,29,20.69
+LEC,16.08,top,Jayce,6,29,20.69
+LEC,16.09,bot,Ezreal,12,30,40.0
+LEC,16.09,bot,Caitlyn,8,30,26.67
+LEC,16.09,bot,Lucian,7,30,23.33
+LEC,16.09,jng,Pantheon,10,30,33.33
+LEC,16.09,jng,Skarner,8,30,26.67
+LEC,16.09,jng,Xin Zhao,8,30,26.67
+LEC,16.09,mid,Azir,8,30,26.67
+LEC,16.09,mid,Ryze,6,30,20.0
+LEC,16.09,mid,Viktor,6,30,20.0
+LEC,16.09,sup,Bard,9,30,30.0
+LEC,16.09,sup,Lulu,8,30,26.67
+LEC,16.09,sup,Karma,7,30,23.33
+LEC,16.09,top,Gnar,10,30,33.33
+LEC,16.09,top,Rumble,8,30,26.67
+LEC,16.09,top,Jayce,4,30,13.33
+LEC,16.1,bot,Ashe,5,19,26.32
+LEC,16.1,bot,Ezreal,5,19,26.32
+LEC,16.1,bot,Caitlyn,4,19,21.05
+LEC,16.1,jng,Vi,5,19,26.32
+LEC,16.1,jng,Xin Zhao,5,19,26.32
+LEC,16.1,jng,Lee Sin,4,19,21.05
+LEC,16.1,mid,Taliyah,5,19,26.32
+LEC,16.1,mid,Annie,4,19,21.05
+LEC,16.1,mid,Cassiopeia,4,19,21.05
+LEC,16.1,sup,Rakan,5,19,26.32
+LEC,16.1,sup,Seraphine,5,19,26.32
+LEC,16.1,sup,Bard,4,19,21.05
+LEC,16.1,top,Rumble,4,19,21.05
+LEC,16.1,top,Renekton,3,19,15.79
+LEC,16.1,top,Twisted Fate,3,19,15.79
+LPL,16.01,bot,Yunara,26,75,34.67
+LPL,16.01,bot,Varus,24,75,32.0
+LPL,16.01,bot,Miss Fortune,21,75,28.0
+LPL,16.01,jng,Jarvan IV,20,75,26.67
+LPL,16.01,jng,Xin Zhao,19,75,25.33
+LPL,16.01,jng,Wukong,18,75,24.0
+LPL,16.01,mid,Azir,25,75,33.33
+LPL,16.01,mid,Ryze,21,75,28.0
+LPL,16.01,mid,Taliyah,18,75,24.0
+LPL,16.01,sup,Alistar,24,75,32.0
+LPL,16.01,sup,Rell,17,75,22.67
+LPL,16.01,sup,Nautilus,16,75,21.33
+LPL,16.01,top,Renekton,23,75,30.67
+LPL,16.01,top,Sion,21,75,28.0
+LPL,16.01,top,K'Sante,19,75,25.33
+LPL,16.02,bot,Yunara,25,85,29.41
+LPL,16.02,bot,Corki,21,85,24.71
+LPL,16.02,bot,Varus,18,85,21.18
+LPL,16.02,jng,Xin Zhao,28,85,32.94
+LPL,16.02,jng,Jarvan IV,20,85,23.53
+LPL,16.02,jng,Pantheon,19,85,22.35
+LPL,16.02,mid,Azir,30,85,35.29
+LPL,16.02,mid,Ryze,26,85,30.59
+LPL,16.02,mid,Orianna,13,85,15.29
+LPL,16.02,sup,Alistar,22,85,25.88
+LPL,16.02,sup,Neeko,17,85,20.0
+LPL,16.02,sup,Lulu,15,85,17.65
+LPL,16.02,top,Rumble,26,85,30.59
+LPL,16.02,top,Sion,24,85,28.24
+LPL,16.02,top,Ambessa,18,85,21.18
+LPL,16.03,bot,Ezreal,13,54,24.07
+LPL,16.03,bot,Yunara,13,54,24.07
+LPL,16.03,bot,Ashe,12,54,22.22
+LPL,16.03,jng,Pantheon,13,54,24.07
+LPL,16.03,jng,Xin Zhao,13,54,24.07
+LPL,16.03,jng,Vi,12,54,22.22
+LPL,16.03,mid,Ryze,12,54,22.22
+LPL,16.03,mid,Ahri,11,54,20.37
+LPL,16.03,mid,Taliyah,11,54,20.37
+LPL,16.03,sup,Karma,12,54,22.22
+LPL,16.03,sup,Nautilus,10,54,18.52
+LPL,16.03,sup,Seraphine,10,54,18.52
+LPL,16.03,top,Renekton,12,54,22.22
+LPL,16.03,top,Ambessa,11,54,20.37
+LPL,16.03,top,Sion,11,54,20.37
+LPL,16.07,bot,Corki,18,59,30.51
+LPL,16.07,bot,Ezreal,18,59,30.51
+LPL,16.07,bot,Yunara,18,59,30.51
+LPL,16.07,jng,Xin Zhao,23,59,38.98
+LPL,16.07,jng,Pantheon,19,59,32.2
+LPL,16.07,jng,Jarvan IV,17,59,28.81
+LPL,16.07,mid,Azir,17,59,28.81
+LPL,16.07,mid,Ryze,15,59,25.42
+LPL,16.07,mid,Aurora,13,59,22.03
+LPL,16.07,sup,Nami,21,59,35.59
+LPL,16.07,sup,Lulu,20,59,33.9
+LPL,16.07,sup,Bard,18,59,30.51
+LPL,16.07,top,Gnar,19,59,32.2
+LPL,16.07,top,Jayce,17,59,28.81
+LPL,16.07,top,Ambessa,15,59,25.42
+LPL,16.08,bot,Ashe,15,49,30.61
+LPL,16.08,bot,Ezreal,15,49,30.61
+LPL,16.08,bot,Lucian,15,49,30.61
+LPL,16.08,jng,Jarvan IV,17,49,34.69
+LPL,16.08,jng,Xin Zhao,15,49,30.61
+LPL,16.08,jng,Pantheon,14,49,28.57
+LPL,16.08,mid,Azir,14,49,28.57
+LPL,16.08,mid,Annie,13,49,26.53
+LPL,16.08,mid,Ryze,13,49,26.53
+LPL,16.08,sup,Seraphine,17,49,34.69
+LPL,16.08,sup,Milio,15,49,30.61
+LPL,16.08,sup,Lulu,12,49,24.49
+LPL,16.08,top,Ambessa,14,49,28.57
+LPL,16.08,top,Gnar,13,49,26.53
+LPL,16.08,top,Sion,13,49,26.53
+LPL,16.09,bot,Ezreal,18,63,28.57
+LPL,16.09,bot,Jhin,17,63,26.98
+LPL,16.09,bot,Corki,16,63,25.4
+LPL,16.09,jng,Pantheon,18,63,28.57
+LPL,16.09,jng,Vi,17,63,26.98
+LPL,16.09,jng,Xin Zhao,16,63,25.4
+LPL,16.09,mid,Ryze,23,63,36.51
+LPL,16.09,mid,Annie,18,63,28.57
+LPL,16.09,mid,Cassiopeia,15,63,23.81
+LPL,16.09,sup,Bard,19,63,30.16
+LPL,16.09,sup,Milio,16,63,25.4
+LPL,16.09,sup,Karma,15,63,23.81
+LPL,16.09,top,Gnar,16,63,25.4
+LPL,16.09,top,Jayce,14,63,22.22
+LPL,16.09,top,K'Sante,14,63,22.22
+LPL,16.1,bot,Ashe,9,36,25.0
+LPL,16.1,bot,Ezreal,9,36,25.0
+LPL,16.1,bot,Caitlyn,7,36,19.44
+LPL,16.1,jng,Lee Sin,8,36,22.22
+LPL,16.1,jng,Trundle,8,36,22.22
+LPL,16.1,jng,Jarvan IV,7,36,19.44
+LPL,16.1,mid,Ryze,9,36,25.0
+LPL,16.1,mid,Annie,8,36,22.22
+LPL,16.1,mid,Aurora,7,36,19.44
+LPL,16.1,sup,Seraphine,9,36,25.0
+LPL,16.1,sup,Nautilus,8,36,22.22
+LPL,16.1,sup,Bard,6,36,16.67
+LPL,16.1,top,Ambessa,9,36,25.0
+LPL,16.1,top,Renekton,7,36,19.44
+LPL,16.1,top,Rumble,7,36,19.44

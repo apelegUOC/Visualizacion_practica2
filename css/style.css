@@ -1,0 +1,161 @@
+/* final_project/css/style.css */
+
+/* Variables CSS para los temas */
+:root {
+    --bg-color: #f7f3ed;
+    --text-color: #333;
+    --font-main: "Georgia", serif;
+    --border-color: #ccc;
+    --card-bg: transparent;
+    --tooltip-bg: rgba(255, 255, 255, 0.95);
+    --tooltip-text: #333;
+    --chart-stroke: #f7f3ed;
+}
+
+body.theme-industrial {
+    --bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --font-main: "Courier New", monospace;
+    --border-color: #444;
+    --card-bg: #2a2a2a;
+    --tooltip-bg: rgba(0, 0, 0, 0.95);
+    --tooltip-text: #fff;
+    --chart-stroke: #2a2a2a;
+}
+
+body.theme-clearblue {
+    --bg-color: #e3f2fd;
+    --text-color: #0d47a1;
+    --font-main: "Arial", sans-serif;
+    --border-color: #90caf9;
+    --card-bg: rgba(255, 255, 255, 0.6);
+    --tooltip-bg: rgba(255, 255, 255, 0.95);
+    --tooltip-text: #0d47a1;
+    --chart-stroke: #e3f2fd;
+}
+
+body { 
+    background-color: var(--bg-color); 
+    color: var(--text-color); 
+    font-family: var(--font-main); 
+    margin: 0;
+    padding: 20px 40px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3 { font-weight: normal; }
+
+header.top-nav {
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px; margin-bottom: 30px;
+}
+
+.controls {
+    padding: 10px 20px; background-color: var(--card-bg); border-radius: 8px; font-family: sans-serif;
+    display: inline-block; border: 1px solid var(--border-color);
+}
+.controls label { font-weight: bold; margin-right: 10px; }
+.controls select { 
+    padding: 5px; font-size: 14px; 
+    background: var(--bg-color); color: var(--text-color); 
+    border: 1px solid var(--border-color); border-radius: 4px;
+}
+
+.tabs-nav {
+    display: flex; gap: 10px; margin-bottom: 20px;
+    border-bottom: 2px solid var(--border-color);
+}
+.tab-btn {
+    background: var(--card-bg); color: var(--text-color);
+    border: 1px solid var(--border-color); border-bottom: none;
+    padding: 10px 20px; font-family: sans-serif; font-weight: bold;
+    cursor: pointer; border-radius: 8px 8px 0 0; opacity: 0.7;
+    transition: opacity 0.3s;
+}
+.tab-btn:hover { opacity: 0.9; }
+.tab-btn.active {
+    background: var(--bg-color); opacity: 1; border-top: 3px solid var(--text-color);
+    margin-bottom: -2px; /* para sobreponerse al border-bottom de nav */
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; animation: fadeIn 0.5s; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.dashboard-section { margin-bottom: 80px; }
+.section-header { margin-bottom: 30px; border-bottom: 1px dashed var(--border-color); padding-bottom: 10px;}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+.full-width { grid-column: 1 / -1; }
+
+.chart-container { 
+    background-color: var(--card-bg); 
+    padding: 20px;
+    border-radius: 8px;
+    display: flex; flex-direction: column; align-items: center;
+    border: 1px solid transparent;
+}
+body.theme-industrial .chart-container, body.theme-clearblue .chart-container {
+    border-color: var(--border-color);
+}
+
+.chart-container h3 { margin-top: 0; margin-bottom: 5px; font-size: 20px; }
+.chart-container p { font-family: sans-serif; font-size: 13px; opacity: 0.8; margin-bottom: 20px; text-align: center; max-width: 800px; }
+
+svg { overflow: visible; font-family: sans-serif; }
+.axis text { fill: var(--text-color); font-weight: bold; }
+.axis path, .axis line { stroke: var(--border-color); }
+
+.tooltip {
+    position: absolute; text-align: center; padding: 8px; font: 12px sans-serif;
+    background: var(--tooltip-bg); color: var(--tooltip-text); border-radius: 4px; pointer-events: none; opacity: 0; z-index: 100;
+    border: 1px solid var(--border-color); box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Agregados para S2 - Compatibilidad con 1-1 */
+:root {
+    --color-sel: #d95f02; /* Travelers orange/terracotta */
+    --color-ref: #1b9e77; /* Travelers teal */
+    --text-muted: #999;
+}
+body.theme-industrial {
+    --color-sel: #f3c623;
+    --color-ref: #666666;
+    --text-muted: #888;
+}
+body.theme-clearblue {
+    --color-sel: #005bb5;
+    --color-ref: #ff9900;
+    --text-muted: #6699cc;
+}
+
+.region-cb-label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; font-weight: bold; padding: 6px 10px; border-radius: 4px; border: 1px solid transparent; transition: all 0.2s; color: var(--text-color); }
+.region-cb-label:hover { background: var(--bg-color); }
+.region-cb-label.inactive-region { color: var(--text-muted); pointer-events: none; opacity: 0.5; }
+.region-cb-label.selected-region { background: var(--color-sel); color: #fff; }
+
+.btn-action { background: transparent; border: 1px solid var(--border-color); color: var(--text-main); padding: 8px 12px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: auto; transition: all 0.2s;}
+.btn-action:hover { background: var(--bg-body); border-color: var(--color-sel); }
+
+.land { fill: var(--bg-color); stroke: var(--border-color); stroke-width: 1px; }
+.node circle { fill: var(--card-bg); stroke: var(--color-sel); stroke-width: 1px; transition: all 0.2s; cursor: pointer; }
+.node text { fill: var(--text-color); font-size: 11px; font-weight: bold; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.node.inactive { opacity: 0.15; pointer-events: none; }
+.node.selected circle { fill: var(--color-sel); stroke: var(--color-sel); stroke-width: 2px; }
+.node.selected text { fill: var(--bg-color); }
+
+.rank-label { font-size: 14px; font-weight: bold; fill: var(--text-muted); }
+.bar-label { fill: var(--text-color); font-size: 12px; font-weight: bold; }
+.bar-label-ref { fill: var(--text-muted); font-size: 11px; }
+
+.toggle-container { display: flex; align-items: center; gap: 10px; padding: 10px; border: 1px solid var(--border-color); border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: bold; }
+.toggle-container:has(input:checked) { background: var(--color-ref); border-color: var(--color-ref); color: #fff; }
